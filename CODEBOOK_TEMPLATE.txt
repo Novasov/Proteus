@@ -1,0 +1,75 @@
+# ============================================================================
+# NOVASOFT Proteus - CODEBOOK TEMPLATE AND REFERENCE
+# ============================================================================
+# THIS FILE IS A TEMPLATE. It is NOT loadable as-is (the placeholders below are
+# not valid words). To get a REAL codebook use one of:
+#   Settings -> 10   generate a private 1024-word codebook (RECOMMENDED)
+#   Settings -> 12   export the built-in lexicon as an editable full file
+# Full step-by-step instructions: CODEBOOK_GUIDE.md (shipped next to this file).
+#
+# WHAT A CODEBOOK IS
+#   A codebook is a private list of 1024 words used by the narrative mode.
+#   Its 16-byte fingerprint is written into every container header, so a
+#   container made with codebook A is REJECTED under codebook B - before any
+#   key derivation. That makes the codebook a MANDATORY THIRD FACTOR:
+#       container secret  +  key file (optional)  +  the SAME codebook
+#   The program password (gate) is separate and never opens a container.
+#
+# FILE FORMAT
+#   Plain text, UTF-8 or ASCII. Extension is irrelevant: .txt is conventional,
+#   but any name/extension works - the program parses the CONTENT.
+#   Lines starting with '#' are comments. Blank lines are ignored.
+#   Four section headers are REQUIRED, in this exact spelling and order:
+#       [ADJECTIVES]
+#       [NOUNS]
+#       [VERBS]
+#       [ADVERBS]
+#   Each section must contain EXACTLY 256 words (1024 total).
+#
+# WORD RULES (validated on load; violations are rejected with a clear message)
+#   * lowercase a-z only. Digits, spaces, hyphens, apostrophes, accents: REJECTED
+#   * one word per line; leading/trailing spaces and tabs are trimmed
+#   * UPPERCASE input is converted to lowercase automatically
+#   * duplicates WITHIN a section: REJECTED
+#   * the same word in DIFFERENT sections: allowed
+#   * a word placed before the first section header: REJECTED
+#   * more than 256 words in a section: REJECTED
+#   * fewer than 256 words in a section: REJECTED
+#
+# RESERVED WORDS (32) - used by the story template, never allowed in a codebook:
+#   the a this that each every one some our meanwhile furthermore subsequently
+#   in addition suddenly eventually at dawn later on distance without hesitation
+#   remarkably as expected before long dusk meantime to end
+#
+# WHY THE WORD COUNT IS FIXED
+#   Each narrative sentence encodes 4 bytes: one adjective, one noun, one verb,
+#   one adverb. 256 choices per slot = exactly 8 bits per slot. Changing the
+#   count would change the encoding and orphan every existing container.
+#
+# LOSING THE CODEBOOK = LOSING THE DATA
+#   There is no recovery. Keep TWO copies on separate media. Menu 15 exports a
+#   transfer kit; the codebook can be included in it.
+#
+# ----------------------------------------------------------------------------
+# STRUCTURE ILLUSTRATION (placeholders - NOT valid words, do not load this file)
+# ----------------------------------------------------------------------------
+[ADJECTIVES]
+# ...exactly 256 lowercase words here, one per line...
+placeholder_adjective_001
+placeholder_adjective_002
+[NOUNS]
+# ...exactly 256 lowercase words here...
+placeholder_noun_001
+placeholder_noun_002
+[VERBS]
+# ...exactly 256 lowercase words here...
+placeholder_verb_001
+placeholder_verb_002
+[ADVERBS]
+# ...exactly 256 lowercase words here...
+placeholder_adverb_001
+placeholder_adverb_002
+# ============================================================================
+# Reminder: the placeholders above contain digits and underscores, so loading
+# THIS file will be rejected on purpose. Generate a real one: Settings -> 10.
+# ============================================================================

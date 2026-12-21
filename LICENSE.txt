@@ -1,0 +1,20 @@
+NOVASOFT Proteus V1
+Copyright (c) 2026 NOVASOFT. All rights reserved.
+
+1. USE. You may use the program for any lawful purpose on machines you control.
+
+2. NO MODIFIED BUILDS. You may not distribute modified builds under the names
+   NOVASOFT or Proteus. Unmodified redistribution of the official files is
+   permitted if SHA256SUMS.txt is included unchanged.
+
+3. NO WARRANTY. THE PROGRAM IS PROVIDED "AS IS". THE AUTHOR IS NOT LIABLE FOR
+   DATA LOSS. ENCRYPTED DATA CANNOT BE RECOVERED WITHOUT ITS KEY - THIS IS A
+   PROPERTY OF ENCRYPTION, NOT A DEFECT.
+
+4. YOUR RESPONSIBILITY. Back up your keys. Comply with your local laws.
+
+5. PRIVACY. No network communication, no telemetry.
+
+6. SOURCE. Source code is not published. No license to the source is granted.
+
+7. MARKS. NOVASOFT, Proteus and the logo are marks of the author.
